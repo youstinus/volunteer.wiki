@@ -1,7 +1,9 @@
-# How to use docker
-Install docker and docker-compose  
+# How to use docker with CMD   
+
 ### Build docker images and runs docker container using settings in Dockerfiles and docker-compose.yml  
-Docker composing many projects:  
+Install docker and docker-compose   
+Composing many projects to docker:
+Creates required images from given configuration file docker-compose.yml:  
 `docker-compose build`  
 Run docker compose:  
 `docker-compose up`  
@@ -9,7 +11,8 @@ Run docker compose:
 ***
 
 ## Run separate docker projects  
-### Build WebApi from path /WebAPI/  
+
+### Build WebApi from path /server/WebAPI/  
 `docker build`  
 Run docker image:  
 `docker run -p 80:80 <imageid>`  
@@ -23,7 +26,8 @@ Run docker image:
 
 ***
 
-## Docker commands   
+## Docker commands to maintain images and containers   
+
 Check running containers:   
 `docker ps`   
 Check all containers:   
