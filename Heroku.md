@@ -1,3 +1,8 @@
+## Login
+`heroku container:login`  
+`heroku login`  
+`docker login`  
+
 ## Deploy server to heroku  
 `cd ./server/WebAPI`  
 `dotnet publish -c Release`  
