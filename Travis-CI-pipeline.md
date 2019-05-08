@@ -5,9 +5,9 @@ Travis.yml can be found inside root directory
 ### Base configurations
 Define what branches to build:  
 
-`branches:<br/>
-  only:<br/>
-  ~- deploy<br/>
+`branches:<br />
+  only:<br />
+  ~- deploy<br />
   ~- /^v.*$/`   
  
 
