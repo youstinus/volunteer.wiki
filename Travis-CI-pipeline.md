@@ -9,7 +9,8 @@ branches:
   only:
   - deploy
   - /^v.*$/
-`
+`   
+
 Using branches only: deploy and git tags that match v letter and any symbols example: v1.0  
 
 Defined main language:  
