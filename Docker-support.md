@@ -21,9 +21,11 @@ CMD ASPNETCORE_URLS=http://*:$PORT dotnet WebAPI.dll
 ```
 
 ### Build project from ./server  
-`dotnet build`   
-`dotnet test`   
-`dotnet publish ./WebAPI -c Release -o ./bin/Docker`   
+```
+dotnet build
+dotnet test
+dotnet publish ./WebAPI -c Release -o ./bin/Docker
+```
 ### Build WebApi from path /server/WebAPI/  
 `docker build`  
 ### Run docker image:  
