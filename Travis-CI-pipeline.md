@@ -24,12 +24,12 @@ Defined NodeJS version:
 Defined `sudo: false`  
 
 Define notifications:  
-`
-notifications:   
-  email:   
-    on_success: always   
-    on_failure: never   
-`
+```
+notifications:
+  email:
+    on_success: always
+    on_failure: never
+```
 
 Defined matrix for building separately back-end, front-end for web, android and ios.  
 
