@@ -1,16 +1,28 @@
-# How to use docker   
+## How to use docker   
 
 ### Preparation
 Install docker, docker-compose, configure docker-compose.yml and separate Dockerfile files
 ### Build docker images   
 `docker-compose build`   
 ### Run docker containers   
-`docker-compose up'
+`docker-compose up`
 
 ***
 
 # How to run separate docker projects  
 
+### ./server/WebAPI/Dockerfile
+`
+FROM microsoft/dotnet:2.1-aspnetcore-runtime
+WORKDIR /app
+COPY ./bin/Docker .
+ENV ASPNETCORE_ENVIRONMENT docker
+CMD ASPNETCORE_URLS=http://*:$PORT dotnet WebAPI.dll
+`
+
+### Build server/WebAPI/ project   
+`dotnet build`   
+`dotnet test`   
 ### Build WebApi from path /server/WebAPI/  
 `docker build`  
 ### Run docker image:  
