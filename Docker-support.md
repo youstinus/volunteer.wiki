@@ -12,13 +12,13 @@ Install docker, docker-compose, configure docker-compose.yml and separate Docker
 # How to run separate docker projects  
 
 ### ./server/WebAPI/Dockerfile
-`
-FROM microsoft/dotnet:2.1-aspnetcore-runtime   
-WORKDIR /app   
-COPY ./bin/Docker .   
-ENV ASPNETCORE_ENVIRONMENT docker   
-CMD ASPNETCORE_URLS=http://*:$PORT dotnet WebAPI.dll   
-`
+```
+FROM microsoft/dotnet:2.1-aspnetcore-runtime
+WORKDIR /app
+COPY ./bin/Docker .
+ENV ASPNETCORE_ENVIRONMENT docker
+CMD ASPNETCORE_URLS=http://*:$PORT dotnet WebAPI.dll
+```
 
 ### Build project from ./server  
 `dotnet build`   
