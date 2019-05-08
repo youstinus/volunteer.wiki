@@ -13,16 +13,17 @@ Install docker, docker-compose, configure docker-compose.yml and separate Docker
 
 ### ./server/WebAPI/Dockerfile
 `
-FROM microsoft/dotnet:2.1-aspnetcore-runtime
-WORKDIR /app
-COPY ./bin/Docker .
-ENV ASPNETCORE_ENVIRONMENT docker
-CMD ASPNETCORE_URLS=http://*:$PORT dotnet WebAPI.dll
+FROM microsoft/dotnet:2.1-aspnetcore-runtime   
+WORKDIR /app   
+COPY ./bin/Docker .   
+ENV ASPNETCORE_ENVIRONMENT docker   
+CMD ASPNETCORE_URLS=http://*:$PORT dotnet WebAPI.dll   
 `
 
-### Build server/WebAPI/ project   
+### Build project from ./server  
 `dotnet build`   
 `dotnet test`   
+`dotnet publish ./WebAPI -c Release -o ./bin/Docker`   
 ### Build WebApi from path /server/WebAPI/  
 `docker build`  
 ### Run docker image:  
