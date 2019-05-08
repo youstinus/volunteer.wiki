@@ -4,10 +4,11 @@ Travis.yml can be found inside root directory
 
 ### Base configurations
 Define what branches to build:  
-`branches:  
-  only:  
-  - deploy  
-  - /^v.*$/`  
+`
+branches:   
+  only:   
+  /- deploy   
+  /- /^v.*$/`   
 Using branches only: deploy and git tags that match v letter and any symbols example: v1.0  
 
 Defined main language:  
@@ -20,10 +21,12 @@ Defined NodeJS version:
 Defined `sudo: false`  
 
 Define notifications:  
-`notifications:  
-  email:  
-    on_success: always  
-    on_failure: never`  
+`
+notifications:   
+  email:   
+    on_success: always   
+    on_failure: never   
+`
 
 Defined matrix for building separately back-end, front-end for web, android and ios.  
 
