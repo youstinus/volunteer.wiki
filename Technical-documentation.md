@@ -14,7 +14,7 @@
 
 #### Pages
 
-##### About page
+##### - About page
 
 ##### Calendar page
 
