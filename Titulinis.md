@@ -1,4 +1,3 @@
-### Turinys
 - [Įvadas apie sistemą](https://github.com/youstinus/volunteer/wiki/Savanoriavimo-sistema)
 - [Vadovas Savanoriams](https://github.com/youstinus/volunteer/wiki/Vadovas-savanoriams)
 - [Vadovas organizacijoms](https://github.com/youstinus/volunteer/wiki/Vadovas-organizacijoms)
