@@ -72,3 +72,16 @@ dotnet publish ./WebAPI -c Release -o ./bin/Docker
 `%LocalAppData%\Android\Sdk\build-tools\28.0.3\zipalign -v 4 app-release-unsigned.apk app-release-signed.apk`
 ### Verify APK
 `%LocalAppData%\Android\Sdk\build-tools\28.0.3\apksigner verify app-release-signed.apk`
+
+
+
+
+# How to use swagger with bearer token and all endpoints
+
+## Login
+POST to api/users/login`{"username":"test","password":"test"}`  
+Returns `{"token":"<bearer-token>"}`  
+Copy `<bearer-token>` value  
+Press authenticate button at the top  
+Paste token value like that: `Bearer <bearer-token>`  
+Use all api while authenticated
