@@ -2,5 +2,7 @@
 - [Vadovas Savanoriams](https://github.com/youstinus/volunteer/wiki/Vadovas-savanoriams)
 - [Vadovas Organizacijoms](https://github.com/youstinus/volunteer/wiki/Vadovas-organizacijoms)
 - [Techninė dokumentacija (EN)](https://github.com/youstinus/volunteer/wiki/Technical-documentation)
+- [Build & Deploy (EN)](https://github.com/youstinus/volunteer/wiki/Build-&-Deploy)
+- [Travis-CI pipeline (EN)](https://github.com/youstinus/volunteer/wiki/Travis-CI-pipeline)
 
 Architektūrinis sprendimas, kaip naudotis, screenshotai, lentelės use case, techninė specifikacija, sudėtingesnis algoritmas, flow diagrama, state diagrama. !!!
