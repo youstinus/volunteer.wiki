@@ -6,6 +6,7 @@ Volunteering system is designed for non-profit seeking organizations who want to
 #### Structure
 Project is structurised using MVC model   
 Directory structure:   
+```
 ├── /server
     └── /Base                              -  Base classes: service, repository, controller, models
     └── /Configurations                    -  Configurations for automapper, database context etc.
@@ -19,6 +20,8 @@ Directory structure:
     └── /Repositories                      -  Repository layer to comunicate with database
     └── /Services                          -  Services for core functionality and algorithms
     └── /Utilities                         -  Utilities, crypto helpers, converters etc.
+```
+
 
 #### Technologies used
 - PostgreSQL
@@ -41,7 +44,7 @@ Server can be tested using command: `dotnet test`
 
 #### Building
 To build project type `dotnet build`
-For other building and publishing instructions please see []()
+For other building and publishing instructions please see [Build & Deploy](https://github.com/youstinus/volunteer/wiki/Build-&-Deploy) page
 
 
 ### Front-end
