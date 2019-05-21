@@ -72,7 +72,18 @@ Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-a
                         ├── home.page.spec.ts
                         ├── home.page.ts   
                 └── /constants                       - Language constants
-                    └── /home                                                                                                            
+                    └── /En.ts        
+                    └── /Lt.ts
+                    └── /Objects.ts 
+                    └── /Strings.ts   
+                └── /models                       
+                    └── /Lang.ts        
+                    └── /Organization.ts
+                    └── /Picture.ts 
+                    └── /Project.ts      
+                    └── /Review.ts
+                    └── /User.ts 
+                    └── /Volunteer.ts                                                                                        
                 └── /shared                           - Shared Feature Module (shared Components, Directives and Pipes)
                     ├── shared.module.ts                
             └── /assets
