@@ -5,8 +5,6 @@
 - [Build & Deploy (EN)](https://github.com/youstinus/volunteer/wiki/Build-&-Deploy)
 - [Travis-CI pipeline (EN)](https://github.com/youstinus/volunteer/wiki/Travis-CI-pipeline)
 
-Architektūrinis sprendimas, kaip naudotis, screenshotai, lentelės use case, techninė specifikacija, sudėtingesnis algoritmas, flow diagrama, state diagrama. !!!
-
 
 #### Material used throughout the production
 - https://cordova.apache.org/docs/en/8.x/guide/platforms/android/
