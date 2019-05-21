@@ -69,7 +69,7 @@ Additional functionality:
       }
 ``` 
 If setting token was unsuccessful, or the whole data haven't matched with data in the database, a **presentNotLoggedIn()** method is being called to inform the user about failed action. 
-- If a user has forgotten his password an asynchronous function **forgotPass()** is being called. It has some validations itself of ``` bollean can``` parameter in order not to show twice at the same time. It uses ```AlertController``` to create an alert with data input. Confirm button passes given data to **sendEmail()** method. 
+- If a user has forgotten his password an asynchronous function **forgotPass()** is being called. It has some validations itself of ``` boolean can``` parameter in order not to show twice at the same time. It uses ```AlertController``` to create an alert with data input. Confirm button passes given data to **sendEmail()** method. 
   - This method takes given email and codes to secret parameters. Then the same imports as in "about" page are being used ``` { HttpHeaders, HttpClient } ``` for forming a message and using **http.post()**, but in this case, a special **makeContent()** method is also used for coding and making active reset link parameter.
 ##### Main page
 "Main" page is visible for all users, it is not dependable on their role. It always uses the same form. When loading:
@@ -89,7 +89,20 @@ There ```ProjectsService``` is being used for getting all the projects from the 
   - **onProjectClicked()** for navigating to project information page.
   - **onOrganizationClicked()** for navigating to organization representation page.
 ##### Menu
-
+"Menu" page is visible for all the users, but what is presented depends on their role. There is 5 different modifications of ```Volunteer, Organization, Moderator, Admin and Anonymous```. Method **getRole()** sets user type. Main atribute in this *menu.page.ts* class is 
+```
+ public pages = [
+        {
+            title: /*Page title*/,
+            url: /*Page link*/,
+            icon: /*Used icon*/,
+            roles: /*Visible roles*/
+        },
+       /*Other links*/
+    ];
+```
+*pages* describe navigation url, titles of the pages and most importantly roles to which the specific buttons will be shown. The user logic is called from .html file, but is checked in **check(i: number)** method, which validates a current user position. Buttons which are seen by the user use ```RouterEvent and Router``` **subscribe()** method for accrediting event.url and setting role.
+- **Logout()** method uses ```UsersService``` to logout the user. It deletes token from browser, logs user out of his current position and navigates with ```NavController``` him to main page. 
 ##### Create project page
 
 ##### Organization page
