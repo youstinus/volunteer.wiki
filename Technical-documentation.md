@@ -135,13 +135,15 @@ Goals:
 - It uses ``` { StreamingMedia, StreamingVideoOptions } ``` form '@ionic-native/streaming-media/ngx' to start presentation video, which is called form **startVideo()** method. This method uses a new instance of streamingVideoOptions and calls the **playVideo()** method. It then loads video from [site](https://drive.google.com/uc?authuser=0&id=1m1CcQUV15qzUJpdmG48rgsTMb-UKUjmN&export=download)
 - It also uses ``` { NavController, MenuController, ToastController, AlertController, LoadingController } ``` libraries. They used for navigation in pages, on open specific sources in different browser tabs and also about visual information for the user if his actions are done correctly. 
 ##### Calendar page
-
+"Calendar" page is used for showing project start dates. It is seen and available for every user. This page uses ```{ CalendarComponent } from 'ionic2-calendar/calendar';``` for creating main component from ```CalendarComponent```.
+- Calendar component has features of swiping to previous and next month. with **back()** and **next()** methods. On active days users can see projects.
+- Each shown project comes up with additional information when clicked. By using **onEventSelected()** method a user can be navigated to the specific project page.
 ##### Change password page
 "Change password" page has two main different states. For deciding which mode it should be on, it uses ```UsersService```. It calls **getRole()** method for setting user role. Then **validateLink()** method takes resetParam which validates the user information. If this process fails, the user will be taken back to the main page.
 Then the page role is being added. Both forms uses imports: ```{ FormGroup, FormBuilder, Validators, AbstractControl, ValidatorFn } from '@angular/forms';
 ``` and ```{ PasswordValidator } from '../registration/password.validator';```. Forms: 
 - First one in when a user is already logged in. The "Change password" page loads form with old and new passwords. It uses **changePassword()** method. The updateLoggedInUser method then is being used. Upon successful action, a user will be taken back to the settings page.
-- The second one is when a user has forgotten his password. Then "Change password" page form changes, and loads form only with reset password form. Then **changePassword()** method is being called and uses the same ```usersService```, only with upadeLoggedInUser. Upon successful action, a user will be taken to login page.
+- The second one is when a user has forgotten his password. Then "Change password" page form changes, and loads form only with reset password form. Then **changePassword()** method is being called and uses the same ```usersService```, only with upadeLoggedInUser. Upon successful action, a user will be taken to the login page.
 
 Additional functionality:
 * For validating passwords a special ```password.validation.ts``` class is created. It uses **mustBeTruthy()** method using parameters from ```AbstractControl```.
@@ -198,14 +200,20 @@ There ```ProjectsService``` is being used for getting all the projects from the 
        /*Other links*/
     ];
 ```
-*pages* describe navigation url, titles of the pages and most importantly roles to which the specific buttons will be shown. The user logic is called from .html file, but is checked in **check(i: number)** method, which validates a current user position. Buttons which are seen by the user use ```RouterEvent and Router``` **subscribe()** method for accrediting event.url and setting role.
-- **Logout()** method uses ```UsersService``` to logout the user. It deletes token from browser, logs user out of his current position and navigates with ```NavController``` him to main page. 
+*pages* describe navigation url, titles of the pages and most important roles to which the specific buttons will be shown. The user logic is called from .html file but is checked in **check(i: number)** method, which validates a current user position. Buttons which are seen by the user use ```RouterEvent and Router``` **subscribe()** method for accrediting event.url and setting role.
+- **Logout()** method uses ```UsersService``` to logout the user. It deletes token from browser, logs user out of his current position and navigates with ```NavController``` him to the main page. 
 ##### Create project page
-
+"Create project" page is shown only for organizations. The project will not be created for any other user, even if he got to this page by any chance.
+- For creating a project **onCreate()** method will be called. For successful submission from **onCreateForm** attribute, all values must be validated. This is provided by libraries```{ FormBuilder, FormGroup, Validators } from '@angular/forms';```. Then ```ProjectService``` is being called for requesting to create a new project with inserted data.
+- For additional features ```AlertController``` is used, to provide useful messages for users about their actions.
 ##### Organization page
-
+"Organization" page is visible for all users but has two different modes. It uses ```usersService``` to set a user role.
+- If a user is an owner of the organization, he will have only a presentation view.
+- If it is a **volunteer** user, they can leave comments about organization activities. **onCreate()** method is being used for creating a new review. Data must be validated by using imports ```{ FormBuilder, FormGroup }```. For creating and saving reviews a ```ReviewsService``` is being used.
+- ```ReviewsService``` is also used when getting the average rating of the organization. Method **getAverage()** uses filtering and additional calculations to get the average rating of the organization.
+- ```ReviewsService``` is also used when comments need to be deleted. This button is only seen by comment owner.
 ##### Organizations list page
-
+"Organization" page is seen by everyone and does not have any additional functionality that depends on the users' role. This page uses ```OrganizationsService``` **get()** method and takes all registered organizations from the database. All organizations are shown for the user as ```ion-card``` which when clicked will call **onOrganizationClicked()** method.
 ##### Organizations settings page
 
 ##### Privacy policy page
