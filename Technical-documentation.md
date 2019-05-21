@@ -26,6 +26,96 @@
 
 ### Front-end
 This site was built using [Ionic 4 App Templates](https://csform.com/ionic-4-app-templates-free-and-premium/)
+**[Project Structure:](https://ionicframework.com/docs/v3/intro/tutorial/project-structure/?fbclid=IwAR13HMftNMWEp8m4Uqa9IJ-kNlDLygdNRZcQ0HJ4oxrUEgJXMUG9k393USw)**
+- ```src/index.html``` is the main entry point for the app, though its purpose is to set up scripts, CSS includes, and bootstrap, or start running our app.
+- ```./src/```Inside of the src directory, we find our code. This is where most of the work for an app takes place. 
+- ```src/app/app.module.ts```  is the entry point for our app.
+- ```./src/app/pages/page.html``` main template:
+```
+<app-header></app-header>
+<ion-content padding>
+
+   <ion-list>
+   </ion-list>
+    
+    <ion-item-divider>
+        <ion-item-group>
+        </ion-item-group>
+    </ion-item-divider>
+
+</ion-content>
+<ion-spinner></ion-spinner>
+```
+
+Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-angular-schematics?fbclid=IwAR0SunIBdGeiGW421Y5hQk_fw-vLRZJqDlpxCV2A5Gq3Bgl53HgeqM_mozQ) structure aligned with the Angular style guide's: 
+```
+├── <PROJECT_ROOT>
+        └── /src
+            └── /app                                  -  App Module
+                ├── app.component.ts
+                ├── app.html
+                ├── app.module.ts
+                ├── app.scss
+                ├── main.ts
+                └── /core                             - Core Feature Module (e.g., Singleton Services/Providers)
+                    ├── core.module.ts
+                    ├── module-import-guard.ts  
+                    └── /logger
+                        ├── console-logger.service.ts
+                        ├── logger.service.ts                               
+                └── /pages                            - Page (Component) Modules
+                    └── /home
+                        ├── home.page.html
+                        ├── home.page.module.ts 
+                        ├── home.page.scss   
+                        ├── home.page.spec.ts
+                        ├── home.page.ts                                                                                                               
+                └── /shared                           - Shared Feature Module (shared Components, Directives and Pipes)
+                    ├── shared.module.ts                
+            └── /assets
+            └── /environments                         - Environment specific configuration   
+                ├── environment.dev.ts
+                ├── environment.ts                        
+            └── /theme
+                ├── facebook-messenger-theme.scss            
+                ├── gradient-mixins.scss
+                ├── gradient.scss
+                ├── green-and-blue-theme.scss                    
+                ├── variables.scss
+            ├── index.html
+            ├── manifest.json
+            ├── service-worker.js
+        └── /config                                   - Webpack Configuration
+            ├── webpack.config.json
+        └── /e2e                                      - E2E Test Configuration
+            ├── app.e2e-spec.ts
+            ├── app.po.ts
+            ├── tsconfig.e2e.json
+        └── /resources                                - Default Resources (e.g., Icon and Splash)
+        └── /www                                      - Ionic's 'dist' directory
+            └── /assets
+            └── /build   
+            ├── index.html
+            ├── manifest.json
+            ├── service-worker.js
+        ├── .editorconfig
+        ├── .gitignore
+        ├── config.xml
+        ├── ionic.config.json
+        ├── karma.conf.json           
+        ├── package.json
+        ├── protractor.conf.json
+        ├── README.md     
+        ├── tsconfig.json
+        ├── tsconfig.ng-cli.json        
+        ├── tslint.json             
+```
+Goals:
+- [x] [Overall structural guidelines](https://angular.io/guide/styleguide#overall-structural-guidelines)
+- [x] [Folders-by-feature structure](https://angular.io/guide/styleguide#folders-by-feature-structure)
+- [x] [Code scaffolding](https://github.com/Robinyo/ionic-angular-schematics?fbclid=IwAR0SunIBdGeiGW421Y5hQk_fw-vLRZJqDlpxCV2A5Gq3Bgl53HgeqM_mozQ#generating-components)
+- [x] [Environment specific configuration](https://github.com/Robinyo/big-top#aliases-and-environment-specific-variables)
+- [x] [Unit and E2E Testing](https://robferguson.org/blog/2017/11/28/testing-your-ionic-3-app/)
 #### Technologies used
 
 #### Pages
