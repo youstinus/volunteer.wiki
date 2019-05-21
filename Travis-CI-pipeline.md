@@ -56,7 +56,13 @@ Defined matrix for building separately back-end, front-end for web, android and 
     after_success:
     - "./scripts/after-success.bat"
 ```
-
+What scripts do:
+- building solution
+- testing
+- building as publish/release binary
+- building as Docker image
+- publishing to heroku as container
+- releasing container publicly
 
 ### Ionic Framework 4 website build pipeline
 
@@ -92,6 +98,13 @@ Defined matrix for building separately back-end, front-end for web, android and 
         branch: deploy
         tags: true
 ```
+What scripts do:
+- define environment
+- install angular and firebase
+- build static website
+- build firebase functions
+- publishes to firebase
+- adds static website to github as release zipped
 
 
 ### Ionic Framework 4 Android build pipeline
@@ -152,7 +165,13 @@ Defined matrix for building separately back-end, front-end for web, android and 
         branch: deploy
         tags: true
 ```
-
+What scripts do:
+- define environment
+- accept lissences
+- install dependencies
+- builds android project with cordova
+- signs apk with given key
+- publish release on github as signed apk
 
 
 ### Ionic Framework 4 iOS build pipeline
@@ -191,4 +210,10 @@ Defined matrix for building separately back-end, front-end for web, android and 
         branch: deploy
         tags: true
 ```
+
+What scripts do:
+- define environment
+- installs dependencies
+- build iOS application using cordova
+- publish app zipped on github releases page
 
