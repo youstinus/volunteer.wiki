@@ -200,8 +200,8 @@ There ```ProjectsService``` is being used for getting all the projects from the 
        /*Other links*/
     ];
 ```
-*pages* describe navigation url, titles of the pages and most important roles to which the specific buttons will be shown. The user logic is called from .html file but is checked in **check(i: number)** method, which validates a current user position. Buttons which are seen by the user use ```RouterEvent and Router``` **subscribe()** method for accrediting event.url and setting role.
-- **Logout()** method uses ```UsersService``` to logout the user. It deletes token from browser, logs user out of his current position and navigates with ```NavController``` him to the main page. 
+*pages* describe navigation URL, titles of the pages and most important roles to which the specific buttons will be shown. The user logic is called from the .html file but is checked in **check(i: number)** method, which validates a current user position. Buttons which are seen by the user use ```RouterEvent and Router``` **subscribe()** method for accrediting event.url and setting role.
+- **Logout()** method uses ```UsersService``` to log out the user. It deletes token from browser, logs user out of his current position and navigates with ```NavController``` him to the main page. 
 ##### Create project page
 "Create project" page is shown only for organizations. The project will not be created for any other user, even if he got to this page by any chance.
 - For creating a project **onCreate()** method will be called. For successful submission from **onCreateForm** attribute, all values must be validated. This is provided by libraries```{ FormBuilder, FormGroup, Validators } from '@angular/forms';```. Then ```ProjectService``` is being called for requesting to create a new project with inserted data.
@@ -215,11 +215,19 @@ There ```ProjectsService``` is being used for getting all the projects from the 
 ##### Organizations list page
 "Organization" page is seen by everyone and does not have any additional functionality that depends on the users' role. This page uses ```OrganizationsService``` **get()** method and takes all registered organizations from the database. All organizations are shown for the user as ```ion-card``` which when clicked will call **onOrganizationClicked()** method.
 ##### Organizations settings page
-
+"Organizations settings" page is only available for the user who is an owner of the organization. This page uses ```UsersService``` for validating user and ```OrganizationsService``` for updating organizations data. 
+- For saving data the imports of ``` { FormGroup, FormBuilder, Validators } from '@angular/forms'``` are used. An **onSaveForm** value is used to pass data for updating organizations' credentials. There are no required fields, so with some unfilled fields, the data should still be updated.
+- Asynchronous function **onDelete** calls **deleteUser** method. Here ```UsersService``` is called again and by authenticating id a successful deletion of a user account should be provided.
 ##### Privacy policy page
-
+"Privacy policy" page is visible for all of the users and does not have any of specific functions implemented inside.
 ##### Project page
-
+"Project" page is visible for every user, but hast 3 different modes.
+- Every user and anonymous only see project data. And can only use methods as:
+  - **copyToClipboard()** which uses **addEventListener()** with ```ClipboardEvent``` to copy selected data.
+  - **onSourceClicked()** which uses ```window``` for creating a new web browser tab.
+- Volunteers also are privileged with using methods of:
+  - **removeFromSaveList()**, **addToSaveList()**, **addToSelecteDProjectS()**, **removeFromSelectedProjectS()**. All these methods use ```ProjectsService``` and use dependently methods as **removeSavedProject** or **removeSelectedProject**. They do not have any more of specific logic underneath them but do require a user authentification.
+- Organizations' owner in addition to anonymous users' functionality can use methods of ```{ NavController } from '@ionic/angular'``` for navigating to "volunteers" or "edit" pages.
 ##### Project edit page
 
 ##### Projects list page
