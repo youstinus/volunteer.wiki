@@ -51,31 +51,29 @@ Architektūrinis sprendimas, kaip naudotis, screenshotai, lentelės use case, te
 - https://github.com/petruisfan/ionic-docker
 - https://github.com/agileek/docker/tree/master/ionic-framework
 - https://viblo.asia/p/ionic-tutorial-with-docker-until-ios-executable-build-file-walk-through-bWrZnPaw5xw
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
+- https://hub.docker.com/r/beevelop/cordova
+- https://stackoverflow.com/questions/26449512/how-to-create-a-signed-apk-file-using-cordova-command-line-interface
+- http://wmpratt.com/swagger-and-asp-net-web-api-part-1/
+- https://cssgradient.io/
+- https://www.codeproject.com/Articles/1257705/Running-ASP-NET-Web-API-Solution-in-Docker
+- https://blog.devcenter.co/deploy-asp-net-core-2-0-apps-on-heroku-eea8efd918b6
+- https://medium.com/@RobertKhou/getting-started-with-entity-framework-core-postgresql-c6fa09681624
+- https://www.youtube.com/watch?time_continue=219&v=wCtNjP9gcqk
+- https://hackernoon.com/continuous-integration-with-angular-cli-ea6a40fa7d3c
+- https://toedter.com/2018/06/02/heroku-docker-deployment-update/
+- https://www.victorhurdugaci.com/github-releases-travis
+- https://docs.travis-ci.com/user/multi-os/
+- https://github.com/okode/ionic-travis/blob/master/.travis.yml
+- https://coveralls.io/jobs/18163004
+- https://codeburst.io/getting-started-with-travis-ci-f3223082f256
+- https://github.com/futurice/pepperoni-app-kit/blob/master/.travis.yml
+- https://twpower.github.io/109-travis-ci-appium-android-test-en
+- https://github.com/okode/ionic-travis
+- https://medium.com/@harmittaa/travis-ci-android-example-357f6e632fc4
+- https://gsferreira.com/archive/2015/02/how-to-encrypt-in-nodejs-and-decrypt-in-c-sharp/
+- https://css-tricks.com/almanac/properties/o/object-fit/
+- https://medium.com/@davembush/adding-css-and-javascript-to-an-angular-cli-project-2b843a8283f3
+- https://ionicframework.com/docs/v3/ionicons/
+- https://medium.com/@ryanchenkie_40935/angular-authentication-using-route-guards-bf7a4ca13ae3
+- https://codeburst.io/using-angular-route-guard-for-securing-routes-eabf5b86b4d1
 
