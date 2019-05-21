@@ -25,106 +25,90 @@
 
 
 ### Front-end
-This site was built using [Ionic 4 App Templates](https://csform.com/ionic-4-app-templates-free-and-premium/)
+This site was built using [Ionic 4 Blank App template](https://ionicframework.com/getting-started#cli)
 
 **[Project Structure:](https://ionicframework.com/docs/v3/intro/tutorial/project-structure/?fbclid=IwAR13HMftNMWEp8m4Uqa9IJ-kNlDLygdNRZcQ0HJ4oxrUEgJXMUG9k393USw)**
 - ```src/index.html``` is the main entry point for the app, though its purpose is to set up scripts, CSS includes, and bootstrap, or start running our app.
 - ```./src/```Inside of the src directory, we find our code. This is where most of the work for an app takes place. 
-- ```src/app/app.module.ts```  is the entry point for our app.
-- ```./src/app/pages/page.html``` main template:
-```
-<app-header></app-header>
-<ion-content padding>
+- ```src/app/app.module.ts```  is the main bootstrap module for our app where all other dependencies described.
+- ```./src/app/pages``` All pages are in this directory.
 
-   <ion-list>
-   </ion-list>
-    
-    <ion-item-divider>
-        <ion-item-group>
-        </ion-item-group>
-    </ion-item-divider>
-
-</ion-content>
-<ion-spinner></ion-spinner>
-```
-
-Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-angular-schematics?fbclid=IwAR0SunIBdGeiGW421Y5hQk_fw-vLRZJqDlpxCV2A5Gq3Bgl53HgeqM_mozQ) structure aligned with the Angular style guide's: 
+Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-angular-schematics?fbclid=IwAR0SunIBdGeiGW421Y5hQk_fw-vLRZJqDlpxCV2A5Gq3Bgl53HgeqM_mozQ). Structure using Angular style guidelines: 
 ```
 ├── <PROJECT_ROOT>
         └── /src
-            └── /app                                  -  App Module
+            └── /app                                  -  Application
                 ├── app.component.ts
                 ├── app.html
                 ├── app.module.ts
                 ├── app.scss
                 ├── main.ts
-                └── /core                             - Core Feature Module (e.g., Singleton Services/Providers)
-                    ├── core.module.ts
-                    ├── module-import-guard.ts  
-                    └── /logger
-                        ├── console-logger.service.ts
-                        ├── logger.service.ts                               
-                └── /pages                            - Page (Component) Modules
-                    └── /home
-                        ├── home.page.html
-                        ├── home.page.module.ts 
-                        ├── home.page.scss   
-                        ├── home.page.spec.ts
-                        ├── home.page.ts   
-                └── /constants                       - Language constants
-                    └── /En.ts        
-                    └── /Lt.ts
-                    └── /Objects.ts 
-                    └── /Strings.ts   
-                └── /models                       
+                └── /constants                        - Language objects and other constants
+                    ├── /En.ts        
+                    ├── /Lt.ts
+                    ├── /Objects.ts 
+                    ├── /Strings.ts  
+                └── /enums                            - Enumerators used in project
+                    ├── /GradeType.ts        
+                    ├── /UserType.ts 
+                └── /guards                           - Route authentication guards 
+                └── /models                           - Models/Objects
                     └── /Lang.ts        
                     └── /Organization.ts
                     └── /Picture.ts 
                     └── /Project.ts      
                     └── /Review.ts
                     └── /User.ts 
-                    └── /Volunteer.ts                                                                                        
-                └── /shared                           - Shared Feature Module (shared Components, Directives and Pipes)
-                    ├── shared.module.ts                
+                    └── /Volunteer.ts                         
+                └── /pages                            - Page (Component) Modules
+                    └── /home                         - Example page component and content
+                        ├── home.page.html
+                        ├── home.page.module.ts 
+                        ├── home.page.scss   
+                        ├── home.page.spec.ts
+                        ├── home.page.ts         
+                    └── /about
+                        ├── ...                       - Page content
+                    └── ...                           - All other pages
+                    └── /volunteers-settings
+                        ├── ...
+                └── /services                         - Services for communication with back-end
+                └── /shared                           - Shared objects that need to be exported and reused
+                └── /templates                        - HTML email templates
+                └── /utilities                        - Helper classes for cryptography and other utils
             └── /assets
-                    └── /icon     
-                    └── /background.jpg
-                    └── /background2.jpg 
-            └── /environments                         - Environment specific configuration   
+                    └── /icon
+                    ├── /background.jpg
+                    ├── /background2.jpg
+            └── /environments                         - Environment specific configuration, back-end urls
                 ├── environment.dev.ts
                 ├── environment.ts                        
             └── /theme
-                ├── facebook-messenger-theme.scss            
-                ├── gradient-mixins.scss
-                ├── gradient.scss
-                ├── green-and-blue-theme.scss                    
                 ├── variables.scss
+            ├── ...                                   - Default ionic 4 files
             ├── index.html
-            ├── manifest.json
-            ├── service-worker.js
-        └── /config                                   - Webpack Configuration
-            ├── webpack.config.json
         └── /e2e                                      - E2E Test Configuration
-            ├── app.e2e-spec.ts
-            ├── app.po.ts
             ├── tsconfig.e2e.json
-        └── /resources                                
-        └── /www                                      - Ionic's 'dist' directory
+        └── /resources                                - Pictures used in project for android and ios devices
+        └── /www                                      - Ionic's built static website directory
             └── /assets
-            └── /build   
+            └── /svg
             ├── index.html
-            ├── manifest.json
-            ├── service-worker.js
-        ├── .editorconfig
+        ├── .dockerignore
+        ├── .firebaserc
         ├── .gitignore
+        ├── angular.json
         ├── config.xml
+        ├── Dockerfile
+        ├── firebase.json
         ├── ionic.config.json
-        ├── karma.conf.json           
+        ├── key.keystore
+        ├── package-lock.json
         ├── package.json
-        ├── protractor.conf.json
-        ├── README.md     
-        ├── tsconfig.json
-        ├── tsconfig.ng-cli.json        
+        ├── procfile
+        ├── README-ionic.md
+        ├── README.md
+        ├── tsconfig.json    
         ├── tslint.json             
 ```
 Goals:
