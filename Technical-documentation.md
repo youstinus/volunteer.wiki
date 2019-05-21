@@ -44,8 +44,8 @@ Server can be tested using command: `dotnet test`
 
 #### Building
 To build project type `dotnet build`
-For other building and publishing instructions please see [Build & Deploy](https://github.com/youstinus/volunteer/wiki/Build-&-Deploy) page
-
+For other building and publishing instructions please see [Build & Deploy](https://github.com/youstinus/volunteer/wiki/Build-&-Deploy) page   
+For Travis-CI please see [Travis-CI pipeline](https://github.com/youstinus/volunteer/wiki/Travis-CI-pipeline) page   
 
 ### Front-end
 This site was built using [Ionic 4 Blank App template](https://ionicframework.com/getting-started#cli)
