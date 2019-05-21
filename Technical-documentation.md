@@ -26,6 +26,7 @@
 
 ### Front-end
 This site was built using [Ionic 4 App Templates](https://csform.com/ionic-4-app-templates-free-and-premium/)
+
 **[Project Structure:](https://ionicframework.com/docs/v3/intro/tutorial/project-structure/?fbclid=IwAR13HMftNMWEp8m4Uqa9IJ-kNlDLygdNRZcQ0HJ4oxrUEgJXMUG9k393USw)**
 - ```src/index.html``` is the main entry point for the app, though its purpose is to set up scripts, CSS includes, and bootstrap, or start running our app.
 - ```./src/```Inside of the src directory, we find our code. This is where most of the work for an app takes place. 
@@ -69,7 +70,9 @@ Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-a
                         ├── home.page.module.ts 
                         ├── home.page.scss   
                         ├── home.page.spec.ts
-                        ├── home.page.ts                                                                                                               
+                        ├── home.page.ts   
+                └── /constants                       - Language constants
+                    └── /home                                                                                                            
                 └── /shared                           - Shared Feature Module (shared Components, Directives and Pipes)
                     ├── shared.module.ts                
             └── /assets
@@ -91,7 +94,7 @@ Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-a
             ├── app.e2e-spec.ts
             ├── app.po.ts
             ├── tsconfig.e2e.json
-        └── /resources                                - Default Resources (e.g., Icon and Splash)
+        └── /resources                                
         └── /www                                      - Ionic's 'dist' directory
             └── /assets
             └── /build   
