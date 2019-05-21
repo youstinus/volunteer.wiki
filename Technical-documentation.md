@@ -25,7 +25,7 @@
 
 
 ### Front-end
-This site was built using [GitHub Pageses]()
+This site was built using [GitHub Pages]()
 #### Technologies used
 
 #### Pages
@@ -46,13 +46,16 @@ Then the page role is being added. Both forms uses imports: ```{ FormGroup, Form
 - First one in when a user is already logged in. The "Change password" page loads form with old and new passwords. It uses **changePassword()** method. The updateLoggedInUser method then is being used. Upon successful action, a user will be taken back to the settings page.
 - The second one is when a user has forgotten his password. Then "Change password" page form changes, and loads form only with reset password form. Then **changePassword()** method is being called and uses the same ```usersService```, only with upadeLoggedInUser. Upon successful action, a user will be taken to login page.
 
+Additional functionality:
 * For validating passwords a special ```password.validation.ts``` class is created. It uses **mustBeTruthy()** method using parameters from ```AbstractControl```.
 * For informing a user about his changes two: **presentSToast()** and **presentFToast()** methods created. They dependantly on failed or succesful change shows information toasts from ```ToastController``` library.
 
 ##### Footer
-
+"Footer" page uses libraries: ```{ Component, OnInit } from '@angular/core';``` and ```{ CookieService } from 'ngx-cookie-service';```. This page is created for:
+- showing our **Platypus© 2019** credit in the bottom navigation menu.
+- showing flags of English ant Lithuania in order for a user to have the possibility to change the language. This button uses ```CookieService``` for setting choosen language.
 ##### Header
-
+"Header" page uses only ```{ Component, OnInit } from '@angular/core';```. This page creates the base header component used in other pages.
 ##### Login page
 
 ##### Main page
