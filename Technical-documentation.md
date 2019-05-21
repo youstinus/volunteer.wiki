@@ -1,12 +1,24 @@
 ### Intro
-
+Volunteering system is designed for non-profit seeking organizations who want to share their projects publicly. Volunteers can register, choose to save or select projects based on their description. This volunteering platform joins people who want to volunteer and people who provide such activities.
 
 ### Back-end
 
 #### Structure
 Project is structurised using MVC model   
 Directory structure:   
-
+├── /server
+    └── /Base                              -  Base classes: service, repository, controller, models
+    └── /Configurations                    -  Configurations for automapper, database context etc.
+    └── /Controllers
+    └── /Entities                          -  Other objects
+    └── /Enums                             -  Enumerated objects
+    └── /Helpers                           -  Helper methods, handlers
+    └── /Middleware                        -  Middleware between methods
+    └── /Migrations                        -  Migrations from models and db context for postgresql database
+    └── /Models                            -  Objects and their relationships
+    └── /Repositories                      -  Repository layer to comunicate with database
+    └── /Services                          -  Services for core functionality and algorithms
+    └── /Utilities                         -  Utilities, crypto helpers, converters etc.
 
 #### Technologies used
 - PostgreSQL
@@ -27,7 +39,9 @@ Server can be tested using command: `dotnet test`
 - Users
 - Volunteers
 
-#### 
+#### Building
+To build project type `dotnet build`
+For other building and publishing instructions please see []()
 
 
 ### Front-end
@@ -41,7 +55,7 @@ This site was built using [Ionic 4 Blank App template](https://ionicframework.co
 
 Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-angular-schematics?fbclid=IwAR0SunIBdGeiGW421Y5hQk_fw-vLRZJqDlpxCV2A5Gq3Bgl53HgeqM_mozQ). Structure using Angular style guidelines: 
 ```
-├── <PROJECT_ROOT>
+├── ionic-ui
         └── /src
             └── /app                                  -  Application
                 ├── app.component.ts
