@@ -25,7 +25,7 @@
 
 
 ### Front-end
-This site was built using [GitHub Pages]()
+This site was built using [Ionic 4 App Templates](https://csform.com/ionic-4-app-templates-free-and-premium/)
 #### Technologies used
 
 #### Pages
@@ -68,11 +68,26 @@ Additional functionality:
         console.log('User was not validated');
       }
 ``` 
-If setting token was unsuccessful, or the whole data haven't matched with data in the database, a ** presentNotLoggedIn() ** method is being called to inform the user about failed action. 
+If setting token was unsuccessful, or the whole data haven't matched with data in the database, a **presentNotLoggedIn()** method is being called to inform the user about failed action. 
 - If a user has forgotten his password an asynchronous function **forgotPass()** is being called. It has some validations itself of ``` bollean can``` parameter in order not to show twice at the same time. It uses ```AlertController``` to create an alert with data input. Confirm button passes given data to **sendEmail()** method. 
-  - This method takes given email and codes to secret parameters. Then the same imports as in "about" page are being used ``` { HttpHeaders, HttpClient } ``` for forming a message and using **http.post()**, but in this case a special **makeContent()** method is also used for coding and making active reset link parameter.
+  - This method takes given email and codes to secret parameters. Then the same imports as in "about" page are being used ``` { HttpHeaders, HttpClient } ``` for forming a message and using **http.post()**, but in this case, a special **makeContent()** method is also used for coding and making active reset link parameter.
 ##### Main page
-
+"Main" page is visible for all users, it is not dependable on their role. It always uses the same form. When loading:
+- 4 most popular projects (from **getProjects()** method ) are being loaded:
+```
+   this.projectsService.get().subscribe(items => {
+            this.projects = items.map(value => {
+               /*Image validation*/
+            });
+            this.filterNewProjects();
+          /*Other actions*/
+        });
+```
+There ```ProjectsService``` is being used for getting all the projects from the database and only **this.filterNewProjects()** filters 4 projects from the list.
+- 4 main organizations are being loaded within **getOrganizations()** method. It uses ```OrganizationsService``` to get all organizations from the database.
+- All projects and organizations are portraitured in ion-cards, so all of them are active. Dependably is it organization or project card, a special method is called:
+  - **onProjectClicked()** for navigating to project information page.
+  - **onOrganizationClicked()** for navigating to organization representation page.
 ##### Menu
 
 ##### Create project page
