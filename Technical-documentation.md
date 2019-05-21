@@ -3,25 +3,31 @@
 
 ### Back-end
 
+#### Structure
+Project is structurised using MVC model   
+Directory structure:   
+
+
 #### Technologies used
+- PostgreSQL
+- Entity Framework
+- Swagger
+- AutoMapper
+- .NET Core
 
 #### Tests
+Testing using xUnit tests   
+Server can be tested using command: `dotnet test`
 
 #### APIs
+- Organizations
+- Pictures
+- Projects
+- Reviews
+- Users
+- Volunteers
 
-##### Organizations
-
-##### Pictures
-
-##### Projects
-
-##### Reviews
-
-##### Users
-
-##### Volunteers
-
-
+#### 
 
 
 ### Front-end
