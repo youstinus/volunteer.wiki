@@ -32,11 +32,11 @@ This site was built using [GitHub Pages]()
 
 ##### About page
 "About us" page contains minimal functionality. 
-- It uses ```FormGroup, FormBuilder, Validator``` libraries in order to compute with user formed data for sending an email:
+- It uses ``` { FormGroup, FormBuilder, Validator } ``` libraries in order to compute with user formed data for sending an email:
   - User must enter a valid email and some type of message, which then will be checked by formBuilder validators.
   - If data has passed the requirements **leaveComment()** method calls **sendEmail()** method. This method then with the information filled by the user sends an email to our volunteering.platypus@gmail.com. This function uses ```HttpClient, HttpHeaders``` libraries. It calls post function to send an email to us.
-- It uses ```StreamingMedia, StreamingVideoOptions``` form '@ionic-native/streaming-media/ngx' to start presentation video, which is called form **startVideo()** method. This method uses a new instance of streamingVideoOptions and calls the **playVideo()** method. It then loads video from [site](https://drive.google.com/uc?authuser=0&id=1m1CcQUV15qzUJpdmG48rgsTMb-UKUjmN&export=download)
-- It also uses ```NavController, MenuController, ToastController, AlertController, LoadingController``` libraries. They used for navigation in pages, on open specific sources in different browser tabs and also about visual information for the user if his actions are done correctly. 
+- It uses ``` { StreamingMedia, StreamingVideoOptions } ``` form '@ionic-native/streaming-media/ngx' to start presentation video, which is called form **startVideo()** method. This method uses a new instance of streamingVideoOptions and calls the **playVideo()** method. It then loads video from [site](https://drive.google.com/uc?authuser=0&id=1m1CcQUV15qzUJpdmG48rgsTMb-UKUjmN&export=download)
+- It also uses ``` { NavController, MenuController, ToastController, AlertController, LoadingController } ``` libraries. They used for navigation in pages, on open specific sources in different browser tabs and also about visual information for the user if his actions are done correctly. 
 ##### Calendar page
 
 ##### Change password page
@@ -53,11 +53,24 @@ Additional functionality:
 ##### Footer
 "Footer" page uses libraries: ```{ Component, OnInit } from '@angular/core';``` and ```{ CookieService } from 'ngx-cookie-service';```. This page is created for:
 - showing our **Platypus© 2019** credit in the bottom navigation menu.
-- showing flags of English ant Lithuania in order for a user to have the possibility to change the language. This button uses ```CookieService``` for setting choosen language.
+- showing flags of English ant Lithuania in order for a user to have the possibility to change the language. This button uses ```CookieService``` for setting the chosen language.
 ##### Header
 "Header" page uses only ```{ Component, OnInit } from '@angular/core';```. This page creates the base header component used in other pages.
 ##### Login page
-
+"Login" page is created for an anonymous user to login to **volunteering.ga** page:
+- For a user to log in he must fill both required fields. Imports ``` { FormBuilder, FormGroup, Validators } ``` are being used for making sure this requirement is being fulfilled. When correct data is passed a ```UsersService``` is being used and login method is used. If data was correct **setUser()** method from ```UsersService``` is being used to set a Token to page for latter identification:
+```
+ if (this.user != null && this.user.token != null) {
+        this.usersService.setUser(user);
+        this.navCtrl.navigateRoot('main').catch(reason => console.log('Error while signing in'));
+      } else {
+        this.presentNotLoggedIn();
+        console.log('User was not validated');
+      }
+``` 
+If setting token was unsucessful, or the whole data haven't matched with data in data base, a **presentNotLoggedIn()** method is being called to inform user about failed action. 
+- If a user has forgotten his password a asyncronious funtionc **forgotPass()** is being called. It has some validations it self of ```bollean can``` parameter in order not to show twice at the same time. It uses ```AlertController``` to create alert with data input. Confim button passes given data to **sendEmail()** method. 
+  - This method takes given email and codes to secret parameters. Then the same imports as in "about" page are being used ``` { HttpHeaders, HttpClient } ``` for forming a message and using **http.post()**, but in this case a special **makeContent()** method is also used for coding and making active reset link parameter.
 ##### Main page
 
 ##### Menu
