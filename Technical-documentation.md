@@ -68,8 +68,8 @@ Additional functionality:
         console.log('User was not validated');
       }
 ``` 
-If setting token was unsucessful, or the whole data haven't matched with data in data base, a **presentNotLoggedIn()** method is being called to inform user about failed action. 
-- If a user has forgotten his password a asyncronious funtionc **forgotPass()** is being called. It has some validations it self of ```bollean can``` parameter in order not to show twice at the same time. It uses ```AlertController``` to create alert with data input. Confim button passes given data to **sendEmail()** method. 
+If setting token was unsuccessful, or the whole data haven't matched with data in the database, a ** presentNotLoggedIn() ** method is being called to inform the user about failed action. 
+- If a user has forgotten his password an asynchronous function **forgotPass()** is being called. It has some validations itself of ``` bollean can``` parameter in order not to show twice at the same time. It uses ```AlertController``` to create an alert with data input. Confirm button passes given data to **sendEmail()** method. 
   - This method takes given email and codes to secret parameters. Then the same imports as in "about" page are being used ``` { HttpHeaders, HttpClient } ``` for forming a message and using **http.post()**, but in this case a special **makeContent()** method is also used for coding and making active reset link parameter.
 ##### Main page
 
