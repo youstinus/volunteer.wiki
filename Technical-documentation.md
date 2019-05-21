@@ -35,13 +35,20 @@ This site was built using [GitHub Pageses]()
 - It uses ```FormGroup, FormBuilder, Validator``` libraries in order to compute with user formed data for sending an email:
   - User must enter a valid email and some type of message, which then will be checked by formBuilder validators.
   - If data has passed the requirements leaveComment() method calls sendEmail() method. This method then with the information filled by the user sends an email to our volunteering.platypus@gmail.com. This function uses ```HttpClient, HttpHeaders``` libraries. It calls post function to send an email to us.
-- It uses ```StreamingMedia, StreamingVideoOptions``` form '@ionic-native/streaming-media/ngx' to start presentation video, which is called form startVideo() method. This method uses a new instance of streamingVideoOptions and calls playVideo method. It then loads video from [site](https://drive.google.com/uc?authuser=0&id=1m1CcQUV15qzUJpdmG48rgsTMb-UKUjmN&export=download)
-- It also uses ```NavController, MenuController, ToastController, AlertController, LoadingController``` libraries. They used navigation in pages, on open specific sources in different browser tabs and also about visual information for the user if his actions are done correctly. 
+- It uses ```StreamingMedia, StreamingVideoOptions``` form '@ionic-native/streaming-media/ngx' to start presentation video, which is called form startVideo() method. This method uses a new instance of streamingVideoOptions and calls the playVideo() method. It then loads video from [site](https://drive.google.com/uc?authuser=0&id=1m1CcQUV15qzUJpdmG48rgsTMb-UKUjmN&export=download)
+- It also uses ```NavController, MenuController, ToastController, AlertController, LoadingController``` libraries. They used for navigation in pages, on open specific sources in different browser tabs and also about visual information for the user if his actions are done correctly. 
 ##### Calendar page
 
 ##### Change password page
+"Change password" page has two main different states. For deciding which mode it should be on, it uses ```UsersService```. It calls *getRole()* method for setting user role. Then *validateLink()* method takes resetParam which validates the user information. If this process fails, the user will be taken back to the main page.
+Then the page role is being added. Both forms uses imports: ```{ FormGroup, FormBuilder, Validators, AbstractControl, ValidatorFn } from '@angular/forms';
+``` and ```{ PasswordValidator } from '../registration/password.validator';```. Forms: 
+-First one in when a user is already logged in. The "Change password" page loads form with old and new passwords. It uses *changePassword()* method. The updateLoggedInUser method then is being used. Upon successful action, a user will be taken back to the settings page.
+-The second one is when a user has forgotten his password. Then "Change password" page form changes, and loads form only with reset password form. Then *changePassword()* method is being called and uses the same ```usersService```, only with upadeLoggedInUser. Upon successful action, a user will be taken to login page.
 
+*For validating passwords a special ```password.validation.ts``` class is created. It uses *mustBeTruthy()* method using parameters from ```AbstractControl```.
 ##### Footer
+*For informing a user about his changes two: *presentSToast()* and *presentFToast()* methods created. They dependantly on failed or succesful change shows information toasts from ```ToastController``` library.
 
 ##### Header
 
