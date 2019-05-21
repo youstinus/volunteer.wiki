@@ -229,11 +229,23 @@ There ```ProjectsService``` is being used for getting all the projects from the 
   - **removeFromSaveList()**, **addToSaveList()**, **addToSelecteDProjectS()**, **removeFromSelectedProjectS()**. All these methods use ```ProjectsService``` and use dependently methods as **removeSavedProject** or **removeSelectedProject**. They do not have any more of specific logic underneath them but do require a user authentification.
 - Organizations' owner in addition to anonymous users' functionality can use methods of ```{ NavController } from '@ionic/angular'``` for navigating to "volunteers" or "edit" pages.
 ##### Project edit page
-
+"Project edit" page is seen only by the organization who is the owner of the project. Only created projects can be edited, in order of unsuccessful attempt to get into edit page *aPageNotFound* will show up.
+- For editing project imports of ```{ FormBuilder, FormGroup, Validators, AbstractControl } from '@angular/forms'``` are used for validating data. **onSaved()**  method uses ```ProjectsService``` to update some information.
+- For deleting a project a method **Delete()** is called. It also uses ```ProjectsService``` for deleting a project. Then method ```location.assign('projects/type/created')``` is called for a valid move from "edit project" page to "create project".
+*Only the owner can edit or delete his projects*.
 ##### Projects list page
-
+"Projects" page is seen by every user. But it has different forms. It uses imports of ```{ Project } from '../../models/Project';
+``` and ```{ ProjectsService } from '../../services/projects.service';```.
+Dependantly on type a methods from ```ProjectsService``` are called:
+- **getSavedItems()** - returns volunteers' saved projects.
+- **getSelectedItems()** - returns volunteers' selected projects .
+- **getCreatedItems()** - returns organizations created projects .
+- **get()** - returns all projects from the database.
+Without that this page filters projects by active and already closed projects using **checkDate()** method.
 ##### Registration page
-
+"Registration" page is only visible for anonymous users. It uses imports ```{ NavController, MenuController, LoadingController, AlertController, ToastController } from '@ionic/angular';
+``` and ```{ PasswordValidator } from './password.validator'``` for navigating through pages, for adding additional information for users and also ```PasswordValidator``` is used for validating inputted password data.
+- For a new user, a registration form is required to be filled fully. When data is filled correctly, the register button becomes valid and asynchronous function **singUp()** will be called. This method uses ```UsersService``` method **register()**. Upon unsuccessful registration **presentNotRegistered()** method is called which uses ```ToastController``` for informing user about failed registration.
 ##### Volunteers list page
 
 ##### Volunteers settings page
