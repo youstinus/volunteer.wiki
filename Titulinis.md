@@ -8,4 +8,74 @@
 Architektūrinis sprendimas, kaip naudotis, screenshotai, lentelės use case, techninė specifikacija, sudėtingesnis algoritmas, flow diagrama, state diagrama. !!!
 
 
-#### Useful references
+#### Material used throughout the production
+- https://cordova.apache.org/docs/en/8.x/guide/platforms/android/
+- https://ionicframework.com/getting-started#cli
+- https://forum.ionicframework.com/t/making-a-website-using-ionic-firebase-hosting/96178/12
+- https://ionicframework.com/docs/installation/cli
+- https://console.firebase.google.com/
+- https://ionicframework.com/docs/components/
+- https://devdactic.com/deploy-ionic-website-heroku/
+- https://github.com/ionic-team/ionic-unit-testing-example
+- http://www.npgsql.org/efcore/
+- https://travis-ci.org/
+- https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-2.2
+- https://aspnetboilerplate.com/Pages/Documents/Zero/Startup-Template-Angular
+- https://github.com/geffzhang/ASP.NET-MVC-Boilerplate/tree/master/Source/Content/ApiTemplate
+- https://docs.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-2.2&tabs=visual-studio
+- https://rehansaeed.com/asp-net-mvc-boilerplate/
+- https://github.com/thangchung/awesome-dotnet-core
+- https://docs.microsoft.com/en-us/aspnet/mvc/overview/security/create-an-aspnet-mvc-5-web-app-with-email-confirmation-and-password-reset
+- https://docs.microsoft.com/en-us/aspnet/web-api/overview/security/
+- https://www.youtube.com/watch?v=JlnSa4Fo608
+- https://jasonwatmore.com/post/2019/01/08/aspnet-core-22-role-based-authorization-tutorial-with-example-api
+- https://github.com/FabianGosebrink/ASPNETCore-WebAPI-Sample/blob/master/SampleWebApiAspNetCore/Controllers/v1/FoodsController.cs
+- https://www.joshmorony.com/using-angular-routing-with-ionic-4/
+- https://www.joshmorony.com/converting-ionic-3-push-pop-navigation-to-angular-routing-in-ionic-4/
+- https://ionicacademy.com/ionic-routing-navigation/
+- https://www.techiediaries.com/ionic-4-angular-routing/
+- https://www.joshmorony.com/a-list-of-common-css-utility-attributes-in-ionic-2/
+- https://ionicframework.com/docs/v1/guide/building.html
+- https://docs.buddybuild.com/troubleshooting/frameworks/cordova_ionic.html
+- https://devdactic.com/10-ionic-problems/
+- https://github.com/mswag/docker-ionic
+- https://hub.docker.com/r/beevelop/ionic/
+- https://github.com/beevelop/docker-ionic
+- https://stackoverflow.com/questions/31835399/how-to-make-apk-file-using-ionic-framework-with-angular
+- https://stackoverflow.com/questions/50705658/how-to-sign-an-apk-through-command-line
+- https://devblogs.microsoft.com/aspnet/bearer-token-authentication-in-asp-net-core/
+- https://www.joshmorony.com/advanced-forms-validation-in-ionic-2/?fbclid=IwAR3pLKiWenWQqhVUWsnzpb5sgBqh-NTpb22gx9dgdlMvAELJro4_Vj1KwE0
+- https://stackoverflow.com/questions/49321000/minimum-supported-gradle-version-is-4-1-current-version-is-3-3
+- https://github.com/mswag/docker-ionic/blob/develop/Dockerfile
+- https://github.com/beevelop/docker-ionic/blob/master/Dockerfile
+- https://github.com/petruisfan/ionic-docker
+- https://github.com/agileek/docker/tree/master/ionic-framework
+- https://viblo.asia/p/ionic-tutorial-with-docker-until-ios-executable-build-file-walk-through-bWrZnPaw5xw
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+
