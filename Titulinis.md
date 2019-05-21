@@ -6,7 +6,7 @@
 - [Travis-CI pipeline (EN)](https://github.com/youstinus/volunteer/wiki/Travis-CI-pipeline)
 
 
-#### Material used throughout the production
+#### Medžiaga naudojama produkto kūrimo metu
 - https://cordova.apache.org/docs/en/8.x/guide/platforms/android/
 - https://ionicframework.com/getting-started#cli
 - https://forum.ionicframework.com/t/making-a-website-using-ionic-firebase-hosting/96178/12
