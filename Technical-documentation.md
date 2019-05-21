@@ -87,6 +87,9 @@ Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-a
                 └── /shared                           - Shared Feature Module (shared Components, Directives and Pipes)
                     ├── shared.module.ts                
             └── /assets
+                    └── /icon     
+                    └── /background.jpg
+                    └── /background2.jpg 
             └── /environments                         - Environment specific configuration   
                 ├── environment.dev.ts
                 ├── environment.ts                        
