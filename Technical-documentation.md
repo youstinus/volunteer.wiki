@@ -234,8 +234,8 @@ There ```ProjectsService``` is being used for getting all the projects from the 
 - For deleting a project a method **Delete()** is called. It also uses ```ProjectsService``` for deleting a project. Then method ```location.assign('projects/type/created')``` is called for a valid move from "edit project" page to "create project".
 *Only the owner can edit or delete his projects*.
 ##### Projects list page
-"Projects" page is seen by every user. But it has different forms. It uses imports of ```{ Project } from '../../models/Project';
-``` and ```{ ProjectsService } from '../../services/projects.service';```.
+"Projects" page is seen by every user. But it has different forms. It uses imports of ```{ Project } from '../../models/Project'
+``` and ```{ ProjectsService } from '../../services/projects.service'```.
 Dependantly on type a methods from ```ProjectsService``` are called:
 - **getSavedItems()** - returns volunteers' saved projects.
 - **getSelectedItems()** - returns volunteers' selected projects .
@@ -243,10 +243,13 @@ Dependantly on type a methods from ```ProjectsService``` are called:
 - **get()** - returns all projects from the database.
 Without that this page filters projects by active and already closed projects using **checkDate()** method.
 ##### Registration page
-"Registration" page is only visible for anonymous users. It uses imports ```{ NavController, MenuController, LoadingController, AlertController, ToastController } from '@ionic/angular';
+"Registration" page is only visible for anonymous users. It uses imports ```{ NavController, MenuController, LoadingController, AlertController, ToastController } from '@ionic/angular'
 ``` and ```{ PasswordValidator } from './password.validator'``` for navigating through pages, for adding additional information for users and also ```PasswordValidator``` is used for validating inputted password data.
 - For a new user, a registration form is required to be filled fully. When data is filled correctly, the register button becomes valid and asynchronous function **singUp()** will be called. This method uses ```UsersService``` method **register()**. Upon unsuccessful registration **presentNotRegistered()** method is called which uses ```ToastController``` for informing user about failed registration.
 ##### Volunteers list page
-
+"Volunteers list" page is seen only by the owner of the project. This page uses ```ProjectsService``` to load project and volunteers of that project. The data of volunteer is being proceeded in **subscribe()** function. 
+- Asynchronous method **onVolunteerClicked()** uses ```{ ModalVolunteerPage } from '../modal-volunteer/modal-volunteer.page'``` to load more information about a volunteers. This modal-page is based on ```ModalController``` and ```LazyLoading``` functions.
 ##### Volunteers settings page
-
+"Volunteers settings" page is only available for the user who is a volunteer. This page uses ```UsersService``` for validating user and ```VolunteersService``` for updating volunteers data. 
+- For saving data the imports of ``` { FormGroup, FormBuilder, Validators } from '@angular/forms'``` are used. An **onSaveForm** value is used to pass data for updating volunteers' credentials. There are no required fields, so with some unfilled fields, the data should still be updated.
+- Asynchronous function **onDelete** calls **deleteUser** method. Here ```UsersService``` is called again and by authenticating id a successful deletion of a user account should be provided.
