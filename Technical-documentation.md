@@ -56,7 +56,11 @@ This site was built using [Ionic 4 Blank App template](https://ionicframework.co
 - ```src/app/app.module.ts```  is the main bootstrap module for our app where all other dependencies described.
 - ```./src/app/pages``` All pages are in this directory.
 
-Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-angular-schematics?fbclid=IwAR0SunIBdGeiGW421Y5hQk_fw-vLRZJqDlpxCV2A5Gq3Bgl53HgeqM_mozQ). Structure using Angular style guidelines: 
+Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-angular-schematics?fbclid=IwAR0SunIBdGeiGW421Y5hQk_fw-vLRZJqDlpxCV2A5Gq3Bgl53HgeqM_mozQ), 
+[Overall structural guidelines](https://angular.io/guide/styleguide#overall-structural-guidelines) and 
+[Folders-by-feature structure](https://angular.io/guide/styleguide#folders-by-feature-structure)
+
+Structure using Angular style guidelines: 
 ```
 ├── ionic-ui
         └── /src
@@ -134,9 +138,6 @@ Our goal was a standardised [Ionic 4 project](https://github.com/Robinyo/ionic-a
         ├── tsconfig.json    
         ├── tslint.json             
 ```
-Goals:
-- [x] [Overall structural guidelines](https://angular.io/guide/styleguide#overall-structural-guidelines)
-- [x] [Folders-by-feature structure](https://angular.io/guide/styleguide#folders-by-feature-structure)
 
 #### Technologies used
 - Ionic Framework 4 with Angular 7
