@@ -7,6 +7,8 @@
 - [Use Heroku registry to publish .NET Core as Docker container](#use-heroku)
 - [How to use Docker](#use-docker)
 
+***
+***
 
 ### Technologies
 - .NET Core
@@ -21,6 +23,7 @@
 - PostgreSQL
 
 
+***
 ***
 
 ### Run WebAPI
@@ -46,6 +49,7 @@ Create docker image from ./server/WebAPI/
 Run docker image:  
 `docker run -p 80:80 <IMAGE_TAG>`  
 
+***
 ***
 
 ### Use Ionic 4
@@ -96,6 +100,7 @@ To run localy
 
 
 ***
+***
 
 ### Use Swagger
 
@@ -106,6 +111,7 @@ Press authenticate button at the top
 Paste token value like that: `Bearer <BEARER_TOKEN>`   
 Use all api while authenticated   
 
+***
 ***
 
 ### Use MSSQL database
@@ -132,6 +138,7 @@ Browser should open with swagger on url:
 `https://localhost:44300/swagger`   
 
 ***
+***
 
 ### Use Heroku
 Login    
@@ -151,6 +158,7 @@ heroku container:push web -a <APP_NAME>
 heroku container:release web -a <APP_NAME>
 ```
 
+***
 ***
 
 ### Use docker   
@@ -180,6 +188,7 @@ Stop container:
 Start existing container:   
 `docker start <CONTAINER_TAG>`   
 
+***
 ***
 
 Platypus (c) 2019
