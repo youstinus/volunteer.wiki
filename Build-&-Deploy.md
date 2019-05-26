@@ -1,11 +1,20 @@
-## How to use docker   
+#### How to use docker   
 
-### Preparation
+Preparation:   
 Install docker, docker-compose, configure docker-compose.yml and separate Dockerfile files
-### Build docker images   
+Build docker images with docker-compose:   
 `docker-compose build`   
-### Run docker containers   
+Or build with docker with extra parameter (see scripts directory):   
+`docker build`
+Run docker containers   
 `docker-compose up`
+Or run docker containers separately:   
+`docker run <IMAGE_TAG>`
+Stop docker container with:   
+`docker stop <IMAGE_TAG>`
+And start again docker image with:   
+`docker start`
+
 
 ***
 
