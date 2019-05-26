@@ -1,7 +1,29 @@
 ### Content
-[Build .NET Core as Docker container](#run-.net-core-as-docker-container)
+- [Technologies](#technologies)
+- [Build .NET Core as Docker container](#run-webapi)
+- [Build Ionic 4 Framework as Android, iOS or Web App](#use-ionic-4)
+- [Use swagger with back-end services](#use-swagger)
+- [Use and start MSSQL database with SSMS](#use-mssql-database)
+- [Use Heroku registry to publish .NET Core as Docker container](#use-heroku)
+- [How to use Docker](#use-docker)
 
-### Run .NET Core as docker container
+
+### Technologies
+- .NET Core
+- Entity Framework
+- Swagger
+- JWT
+- Ionic 4 Framework
+- Angular 7
+- Heroku
+- Travis-CI
+- Firebase
+- PostgreSQL
+
+
+***
+
+### Run WebAPI
 
 Create Dockerfile from ./server/WebAPI/   
 ```
@@ -26,36 +48,7 @@ Run docker image:
 
 ***
 
-### How to use docker   
-
-Preparation:   
-Install docker, docker-compose, configure docker-compose.yml and separate Dockerfile files
-Build docker images with docker-compose:   
-`docker-compose build`   
-Or build image with extra parameter (see scripts directory):   
-`docker build`   
-Run docker containers   
-`docker-compose up`   
-Or run docker containers separately:   
-`docker run <IMAGE_TAG>`   
-Stop docker container with:   
-`docker stop <IMAGE_TAG>`   
-And start again docker image with:   
-`docker start`   
-
-Docker commands to maintain images and containers:   
-Check running containers:   
-`docker ps`   
-Check all containers:   
-`docker ps -a`   
-Stop container:   
-`docker stop <CONTAINER_TAG>`   
-Start existing container:   
-`docker start <CONTAINER_TAG>`   
-
-***
-
-### Build Ionic 4 Framework using angular
+### Use Ionic 4
 
 #### Test
 Unit tests:   
@@ -104,7 +97,7 @@ To run localy
 
 ***
 
-### Swagger
+### Use Swagger
 
 Create POST request to api/users/login`{"username":"test","password":"test"}`   
 Returns `{"token":"<BEARER_TOKEN>"}`   
@@ -115,7 +108,7 @@ Use all api while authenticated
 
 ***
 
-### MSSQL database
+### Use MSSQL database
 #### Prepare MSSQL server database   
 Using Entity Framework with migrations from models   
 Download and install MSSQL Express database (remember connections at the end of installation)   
@@ -140,7 +133,7 @@ Browser should open with swagger on url:
 
 ***
 
-### Publishing to Heroku registry
+### Use Heroku
 Login    
 Open CMD   
 `heroku container:login`  
@@ -158,4 +151,35 @@ heroku container:push web -a <APP_NAME>
 heroku container:release web -a <APP_NAME>
 ```
 
-@Youstinus
+***
+
+### Use docker   
+
+Preparation:   
+Install docker, docker-compose, configure docker-compose.yml and separate Dockerfile files
+Build docker images with docker-compose:   
+`docker-compose build`   
+Or build image with extra parameter (see scripts directory):   
+`docker build`   
+Run docker containers   
+`docker-compose up`   
+Or run docker containers separately:   
+`docker run <IMAGE_TAG>`   
+Stop docker container with:   
+`docker stop <IMAGE_TAG>`   
+And start again docker image with:   
+`docker start`   
+
+Docker commands to maintain images and containers:   
+Check running containers:   
+`docker ps`   
+Check all containers:   
+`docker ps -a`   
+Stop container:   
+`docker stop <CONTAINER_TAG>`   
+Start existing container:   
+`docker start <CONTAINER_TAG>`   
+
+***
+
+Platypus (c) 2019
