@@ -1,4 +1,7 @@
-#### How to build and run .NET Core WebApi as docker container
+### Content
+[Build .NET Core as Docker container](#run-.net-core-as-docker-container)
+
+### Run .NET Core as docker container
 
 Create Dockerfile from ./server/WebAPI/   
 ```
@@ -23,7 +26,7 @@ Run docker image:
 
 ***
 
-#### How to use docker   
+### How to use docker   
 
 Preparation:   
 Install docker, docker-compose, configure docker-compose.yml and separate Dockerfile files
@@ -40,11 +43,7 @@ Stop docker container with:
 And start again docker image with:   
 `docker start`   
 
-
-***
-
 Docker commands to maintain images and containers:   
-
 Check running containers:   
 `docker ps`   
 Check all containers:   
@@ -54,19 +53,22 @@ Stop container:
 Start existing container:   
 `docker start <CONTAINER_TAG>`   
 
+***
 
-#### Build Ionic 4 Framework using angular
+### Build Ionic 4 Framework using angular
 
-##### Test
+#### Test
 Unit tests:   
-`ng test' or `npm run test`   
+`ng test`   
+or   
+`npm run test`   
 e2e tests:   
 ```
 ionic serve
 npm run e2e
 ```
 
-##### Build android
+#### Build android
 Add android platform and build apk:   
 ```
 ionic cordova add android
@@ -83,14 +85,15 @@ Pack APK
 Verify APK   
 `%LocalAppData%\Android\Sdk\build-tools\28.0.3\apksigner verify app-release-signed.apk`   
 
-##### Build iOs
-Add iOs platform and build:   
+
+#### Build iOS
+Add iOS platform and build:   
 ```
 ionic cordova add ios
 ionic cordova build ios --prod --release
 ```
 
-##### Build web app to ./ionic-ui/www/
+#### Build web app to ./ionic-ui/www/
 `ng build --prod --base-href .`   
 For --base-href use `.` for Firebase and use `/` for uploading as static webpage   
 Alternatively add browser and build using cordova    
@@ -99,7 +102,9 @@ To run localy
 `ionic serve`   
 
 
-#### How to use swagger with bearer token and all endpoints
+***
+
+### Swagger
 
 Create POST request to api/users/login`{"username":"test","password":"test"}`   
 Returns `{"token":"<BEARER_TOKEN>"}`   
@@ -108,16 +113,16 @@ Press authenticate button at the top
 Paste token value like that: `Bearer <BEARER_TOKEN>`   
 Use all api while authenticated   
 
+***
 
-#### Prepare .NET Core RESTful Web API services  
-Using Entity Framework with migrations from models  
-
-##### Prepare MSSQL server database  
+### MSSQL database
+#### Prepare MSSQL server database   
+Using Entity Framework with migrations from models   
 Download and install MSSQL Express database (remember connections at the end of installation)   
 Download SSMS (Microsoft SQL Server Management Studio)   
 Connect to database using SSMS by providing server name   
 
-##### Prepare back-end service
+#### Prepare back-end service
 Open appsettings.json and edit connection string to match your current database    
 Or add ENVIRONMENTAL VARIABLE inside parameters   
 Restore NuGet packages (context menu while right clicking on solution)   
@@ -133,8 +138,9 @@ Run WebAPI projects with IIS Express
 Browser should open with swagger on url:   
 `https://localhost:44300/swagger`   
 
+***
 
-#### Publishing .NET Core WebAPI to Heroku as Docker container
+### Publishing to Heroku registry
 Login    
 Open CMD   
 `heroku container:login`  
@@ -152,4 +158,4 @@ heroku container:push web -a <APP_NAME>
 heroku container:release web -a <APP_NAME>
 ```
 
-#### Continuous integration
+@Youstinus
