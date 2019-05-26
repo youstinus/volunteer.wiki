@@ -4,16 +4,16 @@ Preparation:
 Install docker, docker-compose, configure docker-compose.yml and separate Dockerfile files
 Build docker images with docker-compose:   
 `docker-compose build`   
-Or build with docker with extra parameter (see scripts directory):   
-`docker build`
+Or build image with extra parameter (see scripts directory):   
+`docker build`   
 Run docker containers   
-`docker-compose up`
+`docker-compose up`   
 Or run docker containers separately:   
-`docker run <IMAGE_TAG>`
+`docker run <IMAGE_TAG>`   
 Stop docker container with:   
-`docker stop <IMAGE_TAG>`
+`docker stop <IMAGE_TAG>`   
 And start again docker image with:   
-`docker start`
+`docker start`   
 
 
 ***
